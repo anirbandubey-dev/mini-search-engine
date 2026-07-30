@@ -1,0 +1,2 @@
+Search engines use algorithms to rank documents. Developers are studying how ranking systems work and testing new methods.
+Search engines use inverted indexes to retrieve relevant documents quickly.

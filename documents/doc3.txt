@@ -1,0 +1,2 @@
+Machine Learning is a part of artificial Intelligence.
+TF-IDF and cosine similarity can rank search results by relevance.
